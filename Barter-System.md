@@ -3,7 +3,7 @@
 <details><summary>I gave up, show me the solution!</summary>
 
 ```python
-will publish solution later. try the problem yourself first!
+try the problem yourself first!
 ```
 
 </details>
