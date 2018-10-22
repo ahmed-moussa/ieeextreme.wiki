@@ -1,0 +1,1 @@
+![bear sums](https://user-images.githubusercontent.com/2826567/47307205-766b0480-d5fc-11e8-870b-0e272946c7ca.png)
