@@ -1,0 +1,1 @@
+![organizational chart](https://user-images.githubusercontent.com/2826567/47307254-9c90a480-d5fc-11e8-9c22-a8277e92f706.png)
