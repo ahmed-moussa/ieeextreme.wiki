@@ -3,7 +3,7 @@
 <details><summary>I gave up, show me the solution!</summary>
 
 ```python
-try yourself first!
+test yourself first!
 ```
 
 </details>
