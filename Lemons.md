@@ -2,7 +2,7 @@
 
 <details><summary>I gave up, show me the solution!</summary>
 
-```
+```python
 import math
 N, M, S = ( int(s) for s in input().split())    
 print(int( (S *  math.log( N , 2.0) ) + ( (N-1) * M ) ))
