@@ -1,0 +1,1 @@
+![barter system](https://user-images.githubusercontent.com/2826567/47307194-71a65080-d5fc-11e8-88ab-51644c5fef30.png)
