@@ -8,7 +8,7 @@ test yourself first!
 
 <details><summary>I gave up!</summary>
 are you sure?
-<details><summary> Yes: </summary>
+<details><summary>Yes:</summary>
 
 later :D 
 
