@@ -1,5 +1,7 @@
 ![bear sums](https://user-images.githubusercontent.com/2826567/47307205-766b0480-d5fc-11e8-870b-0e272946c7ca.png)
 
+<details><summary>I gave up, show me the solution!</summary>
+
 ```python
 #!/bin/python
 #Ahmed Moussa py 3.0
@@ -34,3 +36,5 @@ if __name__ == '__main__':
     sys.stdin = open("input.txt") #remove before submiting to judge 
     p()
 ```
+
+</details>
