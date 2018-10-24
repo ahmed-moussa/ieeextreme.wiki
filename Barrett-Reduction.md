@@ -3,9 +3,8 @@
 <details><summary>I gave up, show me the solution!</summary>
 
 ```python
-import math
 A, B = ( int(s) for s in input().split() )
-print( math.ceil( ( 1<<B ) / A ) )
+import math; print( math.ceil( ( 1<<B ) / A ) )
 ```
 
 </details>
