@@ -16,7 +16,8 @@ def search(source, dest, g, current_r):
     else:
         for next in g[source]:
             if g[source][next] != 0: #print(source, next, dest)
-                return search(next, dest, g, g[source][next] * current_r)
+                res = search(next, dest, g, g[source][next] * current_r)
+                if res != -1: return res
         return -1
 
 if __name__ == '__main__':
